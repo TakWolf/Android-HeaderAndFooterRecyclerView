@@ -1,6 +1,6 @@
 # Android - HeaderAndFooterRecyclerView
 
-[![Android](https://img.shields.io/badge/android-23%2B-brightgreen?style=flat-square)](https://developer.android.com)
+[![Android](https://img.shields.io/badge/android-24%2B-brightgreen?style=flat-square)](https://developer.android.com)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.takwolf.android.hfrecyclerview/hfrecyclerview?style=flat-square)](https://central.sonatype.com/namespace/io.github.takwolf.android.hfrecyclerview)
 
 一个让 `RecyclerView` 支持 `HeaderView` 和 `FooterView` 的解决方案。
@@ -19,8 +19,8 @@ implementation("androidx.recyclerview:recyclerview:1.4.0")
 implementation("io.github.takwolf.android.hfrecyclerview:hfrecyclerview:0.0.3")
 
 // 可选，分页组件。
-implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
-implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0")
+implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
+implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1")
 implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.2.0")
 implementation("io.github.takwolf.android.hfrecyclerview:paging:0.0.3")
 ```

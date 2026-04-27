@@ -7,12 +7,12 @@ android {
     namespace = "com.takwolf.android.hfrecyclerview"
     compileSdk {
         version = release(37) {
-            minorApiLevel = 0
+            minorApiLevel = 2
         }
     }
 
     defaultConfig {
-        minSdk = 23
+        minSdk = 24
 
         consumerProguardFiles("consumer-rules.pro")
     }
@@ -24,7 +24,7 @@ android {
 }
 
 dependencies {
-    compileOnly("org.jspecify:jspecify:1.0.0")
+    compileOnly("org.jspecify:jspecify:1.0.1")
     compileOnly("androidx.recyclerview:recyclerview:1.4.0")
 }
 

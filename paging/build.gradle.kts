@@ -7,12 +7,12 @@ android {
     namespace = "com.takwolf.android.hfrecyclerview.paging"
     compileSdk {
         version = release(37) {
-            minorApiLevel = 0
+            minorApiLevel = 2
         }
     }
 
     defaultConfig {
-        minSdk = 23
+        minSdk = 24
 
         consumerProguardFiles("consumer-rules.pro")
     }
@@ -24,8 +24,8 @@ android {
 }
 
 dependencies {
-    compileOnly("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
-    compileOnly("androidx.lifecycle:lifecycle-common:2.10.0")
+    compileOnly("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0")
+    compileOnly("androidx.lifecycle:lifecycle-common:2.11.1")
     compileOnly("androidx.recyclerview:recyclerview:1.4.0")
     compileOnly("androidx.swiperefreshlayout:swiperefreshlayout:1.2.0")
     api(project(":hfrecyclerview"))
